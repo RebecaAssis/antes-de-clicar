@@ -1,0 +1,118 @@
+# Diário agêntico — checkpoint 01
+
+**Data:** 16/11/2026.\
+**POD:** Antes de Clicar — Grupo 11.\
+**Status:** documentos revisados na conversa e execução local do script de validação informada pela responsável. Resultado da execução, consolidação no repositório, aprovação coletiva e procedimentos no GitHub ainda precisam ser registrados.
+
+## Contexto e decisões de produto
+
+Após explorar alternativas, a responsável pelo projeto escolheu desenvolver o **Antes de Clicar**, voltado a adultos com dificuldade para avaliar mensagens suspeitas.
+
+Durante a revisão, foram definidas as seguintes orientações:
+
+- O MVP será uma **PWA**, acessível pelo navegador e instalável nos ambientes compatíveis.
+- A instalação será opcional e a análise por IA exigirá conexão com a internet.
+- O escopo inicial será **cobranças e pedidos de dinheiro**.
+- O usuário enviará manualmente texto ou imagem.
+- A análise das imagens considerará **texto, elementos visuais e contexto disponível**, sem se limitar à extração de texto.
+- O resultado explicará os sinais de atenção, os limites da análise e como verificar a situação.
+- A leitura em áudio será opcional.
+- O contato de confiança oferecerá uma **segunda opinião opcional**. O fluxo principal não dependerá de sua participação.
+
+Essas definições foram expressas na conversa. Sua consolidação nos arquivos e aprovação coletiva pelo POD ainda precisam ser registradas.
+
+## Contribuição do assistente
+
+Na preparação inicial, o assistente consultou a apresentação, pesquisou evidências documentais e preparou:
+
+- README e estrutura inicial de pastas.
+- Lean Canvas, hipótese de valor e PRD v0.
+- AGENTS.md v0.
+- Diário inicial, roteiro de entrega e template de PR.
+- Workflow do GitHub Actions e script de validação estrutural dos documentos.
+
+Durante a revisão, o assistente:
+
+- Reformulou o público-alvo e o fluxo para permitir uso independente de familiares.
+- Ajustou a proposta para PWA e análise de imagens.
+- Simplificou requisitos, critérios de aceite, métricas e explicações.
+- Revisou Lean Canvas, hipótese de valor, AGENTS.md e README.
+- Explicou o funcionamento das avaliações da IA, do GitHub Actions e da execução do script Python.
+- Conferiu o script apresentado e constatou que ele já não exigia o arquivo `COMECE_AQUI.md`.
+- Forneceu uma versão do script com comentários e mensagens mais claros, preservando as verificações.
+- Orientou os próximos passos de revisão, PR, CI, merge e tag.
+
+O assistente não implementou a aplicação, não realizou entrevistas ou testes com usuários e não executou procedimentos no GitHub.
+
+## Erros e correções identificados
+
+| Problema identificado | Intervenção humana e correção |
+| --- | --- |
+| O público foi limitado a pessoas que já pedem ajuda a familiares. | A responsável esclareceu que o produto deve atender quem não sabe avaliar a situação, inclusive sem alguém disponível para ajudar. O público foi reformulado. |
+| O compartilhamento parecia obrigatório. | O contato de confiança passou a ser descrito como uma segunda opinião opcional, separada do fluxo principal. |
+| O fluxo exigia conferir texto extraído do print. | A responsável solicitou análise da imagem como um todo. Foram revisados o fluxo e as propostas de RF02 e CA02. |
+| A plataforma estava descrita apenas como aplicação web responsiva. | A responsável definiu PWA, com instalação opcional e análise dependente de internet. |
+| Fluxos, métricas e explicações estavam confusos. | A responsável pediu simplificação. Os textos foram reorganizados e as tabelas foram corrigidas. |
+| O experimento exigia cinco duplas de usuários e contatos. | Foi proposto testar o uso independente com cinco usuários e avaliar o compartilhamento separadamente. O experimento ainda depende de aprovação do POD. |
+| Uma reformulação ampla não correspondeu ao formato desejado. | A responsável preferiu manter a estrutura anterior e revisar os documentos por partes. |
+| Dados sobre canais de golpes divergiram entre um comunicado do Cetic.br e a tabela detalhada. | A divergência foi apontada sem atribuir uma causa não comprovada. O registro em `evidencias-iniciais.md` ainda deverá ser conferido pelo POD. |
+| O roteiro de entrega poderia ser interpretado como obrigatório. | Foi esclarecido que `COMECE_AQUI.md` era um guia sugerido pelo assistente. Sua retirada foi encaminhada, incluindo a remoção do link no README. |
+| Foi levantada a possibilidade de o script exigir o roteiro. | Ao conferir o código fornecido, constatou-se que `COMECE_AQUI.md` já não estava na lista de arquivos obrigatórios. Um link para ele ainda causaria erro caso o arquivo fosse excluído. |
+| A branch sugerida poderia ser confundida com exigência do professor. | Foi esclarecido que `entrega/checkpoint-01` era uma sugestão. A responsável aceitou `feature/checkpoint-01` como nome para organizar as alterações documentais. A tag da entrega permanece `checkpoint-01`. |
+
+## Organização da entrega
+
+**Tag prevista para a entrega:** `checkpoint-01`. Sua criação e publicação ainda não foram confirmadas.
+
+O workflow apresentado inicialmente contém uma regra de `push` para `entrega/checkpoint-01`. Essa configuração deverá ser alinhada à branch escolhida, caso se queira executar a validação a cada envio de commits para ela. A regra de validação dos PRs destinados à `main` já consta no YAML apresentado.
+
+O nome da branch é uma escolha de organização do grupo, não uma exigência do professor.
+
+## Propostas ainda não ratificadas pelo POD
+
+- Stack Angular, Node.js e PostgreSQL.
+- Meta de pelo menos quatro dos cinco participantes escolherem um passo adequado em pelo menos dois dos três cenários.
+- Procedimento de comparação do desempenho com e sem a ferramenta.
+- Meta de análise em até 20 segundos em 95% das execuções do conjunto de teste.
+- Autenticação e convite do contato de confiança.
+- Retenção e exclusão de dados.
+- Provedor de IA e implementação do áudio.
+- Dispositivos e navegadores prioritários para teste.
+- Modelo de receita, preço e limites de uso.
+
+Esses pontos são propostas de trabalho, não resultados de validação nem decisões coletivas já confirmadas.
+
+## Revisão humana e evidências de execução
+
+A responsável revisou criticamente as propostas do assistente e solicitou as correções registradas neste diário. Essa participação não substitui a revisão de outro integrante no PR.
+
+| Campo | Registro |
+| --- | --- |
+| Papéis informados no README | Product Owner: Thabata Leite de Souza Munhoz. Tech Lead: Juan Pablo Alves Almeida. Quality & Ops: Rebeca Oliveira Assis Santos. |
+| Operador e participantes do mob | A registrar. Os papéis informados não comprovam participação em uma sessão de mob. |
+| Documentos revisados na conversa | PRD, Lean Canvas, hipótese de valor, diário agêntico, AGENTS.md e README. |
+| Documentos efetivamente atualizados no repositório | A confirmar, indicando os arquivos e o commit correspondente. |
+| Execução local do script | A responsável informou que executou o script de validação na própria máquina. |
+| Comando utilizado e resultado | A registrar. A saída do terminal não foi fornecida; não é possível registrar aprovação da validação apenas com a confirmação de execução. |
+| Decisões aprovadas ou rejeitadas coletivamente pelo POD | A registrar, com justificativas. |
+| Branch `feature/checkpoint-01` | Nome aceito na conversa; criação e envio ao GitHub ainda não confirmados. |
+| PR e revisão de outro integrante | A registrar o link e o resultado da revisão. |
+| Execução de CI | A registrar o link e o resultado do job `validar-documentos`. |
+| Proteção da `main` e acesso do professor | A confirmar no GitHub. |
+| Commit da entrega | A registrar o identificador. |
+| Tag `checkpoint-01` | A registrar o commit associado e o horário de criação/publicação. |
+
+## Pendências para concluir o checkpoint
+
+ 1. Confirmar que as versões revisadas estão salvas nos arquivos do projeto.
+ 2. Conferir a consistência entre público, escopo, análise de imagens e compartilhamento opcional.
+ 3. Confirmar a retirada do roteiro de entrega e de seu link no README, conforme a decisão tomada.
+ 4. Alinhar a configuração do workflow à branch escolhida.
+ 5. Registrar a saída da validação local e corrigir eventuais falhas.
+ 6. Revisar os documentos e as propostas com o POD.
+ 7. Enviar as alterações, abrir o PR e obter revisão de outro integrante.
+ 8. Conferir o CI, a proteção da `main` e o acesso do professor.
+ 9. Após aprovação e merge, publicar a tag `checkpoint-01`.
+10. Completar o diário com as evidências efetivamente obtidas.
+
+A validação estrutural dos documentos não comprova o funcionamento da aplicação, a qualidade das respostas da IA ou a execução das configurações no GitHub. Não registrar como concluídos procedimentos apenas planejados.
