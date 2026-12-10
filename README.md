@@ -10,11 +10,7 @@ Se desejar, o usuário pode ouvir a explicação ou solicitar uma segunda opini�
 
 ## Status
 
-Checkpoint 01 — Inception: definição inicial do produto e preparação da documentação.
-
-Proposta preparada em 16/11/2026, com revisões realizadas durante sua elaboração e pendente de aprovação coletiva do POD.
-
-Nesta etapa, não há aplicação implementada, entrevistas realizadas, deploy ou resultados de avaliação registrados. O nome do produto é provisório, sem verificação de marca.
+Checkpoint 02 — documentação preparada para revisão do POD. O discovery usa pesquisa documental. O protótipo, o teste com usuários e a avaliação real da IA pertencem às etapas seguintes. O nome do produto é provisório.
 
 ## POD e papéis
 
@@ -78,12 +74,17 @@ A instalação da PWA não significa que a análise funcione offline.
 
 ## Documentos
 
-- \[Lean Canvas\](docs/produto/lean-canvas.md)
-- \[Hipótese de valor\](docs/produto/hipotese.md)
-- \[PRD v0\](docs/produto/prd.md)
-- \[Evidências e fontes iniciais\](docs/produto/evidencias-iniciais.md)
-- \[Instruções para agentes de desenvolvimento\](AGENTS.md)
-- \[Diário agêntico do checkpoint 01\](docs/diario/checkpoint-01.md)
+- [Lean Canvas](docs/produto/lean-canvas.md)
+- [Hipótese de valor](docs/produto/hipotese.md)
+- [PRD v1](docs/produto/prd.md)
+- [Evidências e fontes iniciais](docs/produto/evidencias-iniciais.md)
+- [Instruções para agentes de desenvolvimento](AGENTS.md)
+- [Diário agêntico do checkpoint 01](docs/diario/checkpoint-01.md)
+- [Discovery documental](docs/produto/discovery.md)
+- [AI Canvas](docs/produto/ai-canvas.md)
+- [Priorização MoSCoW](docs/produto/moscow.md)
+- [Histórias e critérios de aceite](docs/specs/historias-usuario.md)
+- [Diário agêntico do checkpoint 02](docs/diario/checkpoint-02.md)
 
 ## Organização do repositório
 
@@ -133,32 +134,18 @@ O planejamento prevê uma primeira versão mínima integrada e publicada no chec
 - Entre aulas, colaborar de forma assíncrona por PR.
 - Seguir o ciclo: agente propõe o plano → POD aprova → agente executa → POD revisa e valida.
 - Registrar contribuições da IA, erros e correções humanas no diário agêntico.
-- Publicar a tag checkpoint-01 até 22h40 do encontro correspondente, após concluir a revisão da entrega.
+- Criar a tag `checkpoint-02` no commit aprovado após revisão, CI e merge.
 - Confirmar o usuário GitHub do professor e adicioná-lo como colaborador.
 
 A descrição dessas regras não comprova que as configurações e ações já foram executadas. As evidências deverão ser registradas no diário.
 
 ## Validação documental
 
-Workflow previsto no pacote inicial: **checkpoint-docs**, com o job **validar-documentos**.
+O workflow `checkpoint-docs` executa o job `validar-documentos` em PRs para a main. Na raiz do repositório, use:
 
-A verificação confere a presença e a estrutura dos arquivos exigidos pelo script, incluindo o preenchimento dos integrantes no README.
+```shell
+python scripts/validar_entrega.py --checkpoint 01
+python scripts/validar_entrega.py --checkpoint 02
+```
 
-Ela não testa:
-
-- O funcionamento da aplicação.
-- A qualidade das respostas da IA.
-- A veracidade das pesquisas.
-- As configurações de proteção do GitHub.
-
-Para executar localmente, na raiz do repositório:
-
-`python scripts/validar_entrega.py`
-
-No Windows, se necessário:
-
-`py scripts/validar_entrega.py`
-
-Os nomes dos integrantes já estão preenchidos neste README. Ainda é necessário executar a validação e conferir seu resultado, pois outros requisitos estruturais podem estar pendentes.
-
-As verificações serão ampliadas conforme a aplicação for desenvolvida.
+No Windows também é possível usar `py`. Sem argumento, o script conserva o modo do checkpoint 01. O modo 02 inclui o conjunto documental atual e os vínculos entre requisitos, prioridades, evidências e histórias. Qualidade da pesquisa, aprovação humana e controles no GitHub exigem verificação própria.
