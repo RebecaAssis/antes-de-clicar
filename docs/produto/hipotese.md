@@ -1,6 +1,6 @@
 # Hipótese de valor
 
-Versão 0 — proposta de experimento, sem resultados.
+Checkpoint 02 — hipótese em revisão. O [discovery documental](discovery.md) reuniu evidências de cobranças por mensagem (EVD-06), práticas digitais (EVD-04) e alternativas (EVD-07). A resposta dos usuários à PWA continua desconhecida.
 
 ## Hipótese principal
 
@@ -15,7 +15,9 @@ O contato de confiança será avaliado separadamente, como uma segunda opinião 
 
 **Essas metas são propostas para um teste inicial e precisam ser aprovadas pelo POD.** Não são resultados nem exigências do professor. Um teste com cinco participantes não comprova eficácia para toda a população nem redução de golpes.
 
-## Experimento proposto
+## Proposta futura de validação com usuários
+
+Execução sujeita a aprovação e agendamento pelo POD. O checkpoint 03 exige teste do protótipo com pelo menos dois usuários. O POD poderá combinar esse teste com o experimento de cinco participantes se o protótipo permitir medir o objetivo escolhido. O checkpoint 02 usa pesquisa documental.
 
 1. **Selecionar cinco participantes do público-alvo.** Recrutar adultos que tenham dificuldade para avaliar cobranças ou pedidos de dinheiro recebidos por mensagem. Não exigir a participação de familiares ou contatos de confiança.
 
@@ -60,6 +62,4 @@ A avaliação mede **a capacidade de decidir como verificar**, e não apenas ace
 
 ## Estado das evidências
 
-A pesquisa documental inicial está registrada em `evidencias-iniciais.md`. Até o momento, não há resultados de entrevistas ou testes com usuários registrados neste documento.
-
-As metas e os procedimentos acima são propostas. Os resultados reais, as limitações e as decisões do POD deverão ser registrados após a execução do experimento.
+A amostra de conveniência de cinco pessoas limita a generalização. A ordem sem/com ferramenta pode produzir aprendizagem mesmo alternando os conjuntos. Quando o experimento ocorrer, registrar por cenário a decisão, a justificativa, a classificação e a ajuda recebida, usando códigos de participante. Apresentar contagens por condição, limites e decisões subsequentes. Resultados e datas aguardam a execução.
