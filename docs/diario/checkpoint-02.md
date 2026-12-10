@@ -29,9 +29,11 @@ Preparou MoSCoW, histórias e critérios, PRD v1 em revisão, atualização da h
 | `python -B scripts/validar_entrega.py --checkpoint 02` | Estrutura documental OK, incluindo referências locais, fichas e vínculos das histórias. |
 | Controle negativo em memória no validador | Ao trocar um requisito por um ID inexistente na primeira história, foram detectadas a referência inválida e a divergência com a matriz. Os arquivos de produto ficaram intactos durante o controle. |
 | `git diff --check` | Sem erros de espaços nos arquivos rastreados. O Git avisou sobre conversão LF/CRLF no Windows. |
-| Leitura cruzada e estado do Git | Conferidos os seis pilares, nove RF, nove RNF, 14 histórias, 26 critérios, quatro categorias MoSCoW e sete fichas. A árvore local contém a preparação para revisão, sem commit desta etapa. A tag checkpoint-01 continua em 064490b. |
+| Leitura cruzada e estado do Git | Conferidos os seis pilares, nove RF, nove RNF, 14 histórias, 26 critérios, quatro categorias MoSCoW e sete fichas. A preparação documental foi publicada na branch `feature/checkpoint-02` e submetida à PR #3, que permanece aberta para revisão. A revisão independente, a aprovação e a integração à `main` ainda estão pendentes. A tag `checkpoint-01` continua associada ao merge anterior. |
 
-,As metas experimentais e a qualidade do produto aguardam validações futuras.
+As metas experimentais e a qualidade do produto aguardam validações futuras.
+
+Separadamente, a coleta de respostas do formulário externo com voluntários está em andamento; as respostas e a síntese serão incorporadas em um próximo commit da PR #3. Essa atividade não é considerada concluída nesta versão.
 
 ## Revisão dos sete campos da StartSe — 09/12/2026
 
@@ -39,10 +41,10 @@ A responsável autorizou adequar o Canvas ao formulário e delimitou o trabalho 
 
 A execução de `python -B scripts/validar_entrega.py --checkpoint 02` retornou `Checkpoint 02: estrutura documental OK.` A verificação incluiu destinos de links locais. Uma comparação adicional confirmou os sete títulos e sua ordem exata. A prova de conceito sem código e o experimento com usuários continuam como possibilidades futuras. O preenchimento e o salvamento na StartSe aguardam confirmação.
 
-- [x] Revisão por outro integrante
+- [ ] Revisão por outro integrante
 
-- [x] preenchimento externo do AI Canvas
+- [ ] Confirmação do preenchimento e salvamento externo do AI Canvas
 
 - [x] CI remoto
 
-- [x] Merge com a main e tag checkpoint-02
+- [ ] Merge com a main e tag checkpoint-02
