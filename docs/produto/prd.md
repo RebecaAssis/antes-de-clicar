@@ -4,8 +4,7 @@ Versão para revisão do POD em 09/12/2026. O plano documental foi autorizado. A
 
 ## 1. Visão e objetivo
 
-Ajudar adultos com dificuldade para avaliar cobranças e pedidos de dinheiro a compreender essas mensagens e escolher como verificá-las antes de agir, com explicação acessível e apoio opcional de um contato de confiança.\
-O Antes de Clicar auxilia na prevenção a golpes, ajudando o usuário a identificar os sinais e entender o que verificar antes de agir. A análise considera o texto ou a imagem enviados, mas não garante que a mensagem seja verdadeira nem confirma a identidade do remetente. A IA deve explicar quais trechos ou elementos visuais motivaram sua avaliação. As recomendações sobre como verificar a situação devem seguir orientações de fontes confiáveis, previamente revisadas pela equipe e identificadas no aplicativo.
+O Antes de Clicar tem como objetivo ajudar adultos com dificuldade para avaliar cobranças e pedidos de dinheiro recebidos por mensagem. A PWA analisa o texto ou a imagem enviados manualmente e apresenta, em linguagem simples, o que está sendo solicitado, quais sinais merecem atenção e como verificar a situação antes de agir. A análise não comprova a identidade do remetente nem garante que a mensagem seja verdadeira. A IA deve explicar quais trechos ou elementos visuais motivaram sua avaliação, e as recomendações devem se apoiar em fontes confiáveis, previamente revisadas pela equipe e identificadas no aplicativo.
 
 **Evidência observada.** O alerta governamental EVD-06 descreve falsas cobranças com aparência oficial. A EVD-04 documenta diferenças nas práticas de verificação e envio de conteúdo. **Interpretação para revisão.** Explicar um elemento observável e indicar um canal independente pode ajudar o usuário a escolher o próximo passo. **Hipótese.** Esse benefício precisa ser observado com o público. [Discovery e limitações](discovery.md)
 
