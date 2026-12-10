@@ -104,15 +104,24 @@ A responsável revisou criticamente as propostas do assistente e solicitou as co
 
 ## Pendências para concluir o checkpoint
 
- 1. Confirmar que as versões revisadas estão salvas nos arquivos do projeto.
- 2. Conferir a consistência entre público, escopo, análise de imagens e compartilhamento opcional.
- 3. Confirmar a retirada do roteiro de entrega e de seu link no README, conforme a decisão tomada.
- 4. Alinhar a configuração do workflow à branch escolhida.
- 5. Registrar a saída da validação local e corrigir eventuais falhas.
- 6. Revisar os documentos e as propostas com o POD.
- 7. Enviar as alterações, abrir o PR e obter revisão de outro integrante.
- 8. Conferir o CI, a proteção da `main` e o acesso do professor.
- 9. Após aprovação e merge, publicar a tag `checkpoint-01`.
-10. Completar o diário com as evidências efetivamente obtidas.
+ Confirmar que as versões revisadas estão salvas nos arquivos do projeto.
+
+- [x] Conferir a consistência entre público, escopo, análise de imagens e compartilhamento opcional.
+
+- [x] Confirmar a retirada do roteiro de entrega e de seu link no README, conforme a decisão tomada
+
+- [x]  Alinhar a configuração do workflow à branch escolhida.
+
+- [x] Registrar a saída da validação local e corrigir eventuais falhas.
+
+- [x] Revisar os documentos e as propostas com o POD.
+
+- [x] Enviar as alterações, abrir o PR e obter revisão de outro integrante.
+
+- [x] Conferir o CI, a proteção da `main` e o acesso do professor.
+
+- [x] Após aprovação e merge, publicar a tag `checkpoint-01`.
+
+- [x] Completar o diário com as evidências efetivamente obtidas.
 
 A validação estrutural dos documentos não comprova o funcionamento da aplicação, a qualidade das respostas da IA ou a execução das configurações no GitHub. Não registrar como concluídos procedimentos apenas planejados.
