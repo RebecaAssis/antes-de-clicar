@@ -1,13 +1,17 @@
-# PRD v0 — Antes de Clicar
+# PRD v1 — Antes de Clicar
 
-Data: 16/11/2026. Esqueleto inicial dos seis pilares do checkpoint 01, pendente de revisão do POD. Não equivale ao PRD v1 do checkpoint 02.
+Versão para revisão do POD em 09/12/2026. O plano documental foi autorizado. A ratificação coletiva das prioridades e métricas está pendente.
 
 ## 1. Visão e objetivo
 
-Ajudar pessoas com pouca familiaridade digital a compreender mensagens suspeitas e escolher como verificá-las antes de agir, com explicação acessível e apoio opcional de um contato de confiança.\
-O Antes de Clicar auxilia na prevenção a golpes, ajudando o usuário a identificar os sinais e entender o que verificar antes de agir. A análise considera o texto ou a imagem enviados, mas não garante que a mensagem seja verdadeira nem confirma a identidade do remetente. A IA deve explicar quais trechos motivaram sua avaliação. As recomendações sobre como verificar a situação devem seguir orientações de fontes confiáveis, previamente revisadas pela equipe e identificadas no aplicativo.
+Ajudar adultos com dificuldade para avaliar cobranças e pedidos de dinheiro a compreender essas mensagens e escolher como verificá-las antes de agir, com explicação acessível e apoio opcional de um contato de confiança.\
+O Antes de Clicar auxilia na prevenção a golpes, ajudando o usuário a identificar os sinais e entender o que verificar antes de agir. A análise considera o texto ou a imagem enviados, mas não garante que a mensagem seja verdadeira nem confirma a identidade do remetente. A IA deve explicar quais trechos ou elementos visuais motivaram sua avaliação. As recomendações sobre como verificar a situação devem seguir orientações de fontes confiáveis, previamente revisadas pela equipe e identificadas no aplicativo.
 
-**MVP proposto:** PWA responsiva, com prioridade para uso no celular, acessível por uma URL pública e instalável nos dispositivos e navegadores compatíveis. O envio de texto ou print será manual. O escopo inicial contempla mensagens de cobrança e pedidos de dinheiro de supostos familiares, incluindo exemplos fraudulentos, legítimos e ambíguos. Não será necessário escolher uma categoria antes de enviar o conteúdo. A análise por IA exigirá conexão com a internet. A instalação será opcional e não será necessária para usar as funcionalidades principais
+**Evidência observada.** O alerta governamental EVD-06 descreve falsas cobranças com aparência oficial. A EVD-04 documenta diferenças nas práticas de verificação e envio de conteúdo. **Interpretação para revisão.** Explicar um elemento observável e indicar um canal independente pode ajudar o usuário a escolher o próximo passo. **Hipótese.** Esse benefício precisa ser observado com o público. [Discovery e limitações](discovery.md)
+
+**Decisão informada para este checkpoint.** O discovery usa pesquisa documental. O [AI Canvas](ai-canvas.md) especifica dados, riscos e critérios propostos de avaliação da IA.
+
+**MVP proposto:** PWA responsiva, com prioridade para uso no celular, acessível por uma URL pública e instalável nos dispositivos e navegadores compatíveis. O envio de texto ou print será manual. O escopo inicial contempla mensagens de cobrança e pedidos de dinheiro, incluindo exemplos fraudulentos, legítimos e ambíguos. Não será necessário escolher uma categoria antes de enviar o conteúdo. A análise por IA exigirá conexão com a internet. A instalação será opcional e não será necessária para usar as funcionalidades principais.
 
 **Fora do escopo do MVP:** acesso automático a mensagens do WhatsApp, SMS ou e-mail; monitoramento contínuo de mensagens; abertura ou navegação em links recebidos; confirmação da identidade do remetente por voz; detecção de áudios, imagens ou vídeos manipulados por IA (deepfakes); acesso remoto ao dispositivo; realização de pagamentos ou transferências; e análise de fraudes fora das categorias iniciais de cobranças e pedidos de dinheiro. O usuário deverá enviar manualmente o texto ou print que deseja analisar.
 
@@ -29,17 +33,17 @@ Após a análise, o usuário pode ouvir a explicação ou solicitar uma segunda 
 
 ## 3. Requisitos funcionais
 
-| ID | Requisito | Prioridade inicial |
+| ID | Requisito | MoSCoW proposta |
 | --- | --- | --- |
-| RF01 | Receber texto colado ou imagem enviada manualmente, com validação de formato e limite | Essencial |
-| RF02 | Analisar o texto e os elementos visuais das imagens enviadas, considerando o contexto disponível. Informar quando a qualidade da imagem impedir uma avaliação adequada e solicitar um novo envio quando necessário. | Essencial |
-| RF03 | Apresentar pedido identificado, indícios vinculados a trechos, limites e próximos passos | Essencial |
-| RF04 | Permitir ouvir e interromper a leitura do resultado, mantendo o texto disponível | Essencial para a proposta acessível |
-| RF05 | Convidar um contato de confiança, obter aceite e revisar conteúdo antes de compartilhar | Essencial |
-| RF06 | Receber resposta identificada do contato, separada da análise automática | Essencial |
-| RF07 | Encerrar/excluir caso e revogar o acesso compartilhado | Essencial |
-| RF08 | Registrar feedback de utilidade opcional e eventos de uso sem conteúdo privado | Importante |
-| RF09 | Permitir a instalação da PWA nos ambientes compatíveis, com orientação acessível sobre como instalar. Manter o fluxo principal disponível pelo navegador, sem exigir instalação. | Essencial para a proposta PWA |
+| RF01 | Receber texto colado ou imagem enviada manualmente, com validação de formato e limite | Must have |
+| RF02 | Analisar o texto e os elementos visuais das imagens enviadas, considerando o contexto disponível. Informar quando a qualidade da imagem impedir uma avaliação adequada e solicitar um novo envio quando necessário. | Must have |
+| RF03 | Apresentar pedido identificado, indícios vinculados a trechos, limites e próximos passos | Must have |
+| RF04 | Permitir ouvir e interromper a leitura do resultado, mantendo o texto disponível | Must have |
+| RF05 | Convidar um contato de confiança, obter aceite e revisar conteúdo antes de compartilhar | Must have |
+| RF06 | Receber resposta identificada do contato, separada da análise automática | Must have |
+| RF07 | Encerrar/excluir caso e revogar o acesso compartilhado | Must have |
+| RF08 | Registrar feedback de utilidade opcional e eventos de uso sem conteúdo privado | Should have |
+| RF09 | Permitir a instalação da PWA nos ambientes compatíveis, com orientação acessível sobre como instalar. Manter o fluxo principal disponível pelo navegador, sem exigir instalação. | Must have |
 
 O contato deve ser verificado por autenticação ou convite de uso único associado à identidade aceita; link público permanente não é suficiente. Método exato a definir em ADR. Não enviar mensagens a terceiros sem ação explícita do usuário. Compartilhamento deve mostrar exatamente o que será enviado, sem prometer anonimização automática perfeita.
 
@@ -59,27 +63,32 @@ Resultados possíveis: sinais de risco identificados; informações insuficiente
 | RNF08 — plataforma e compatibilidade | Disponibilizar a aplicação por HTTPS, com interface responsiva e configuração necessária à instalação como PWA nos ambientes compatíveis. Definir e registrar os dispositivos e navegadores usados na validação. |
 | RNF09 — conectividade e armazenamento local | Informar claramente quando não houver conexão e impedir novas solicitações de análise enquanto estiver offline. No MVP, não disponibilizar mensagens, prints ou resultados para consulta offline nem armazená-los automaticamente em cache persistente no dispositivo. |
 
-## 5. Critérios de aceite iniciais
+## 5. Critérios de aceite
 
-| ID / vínculo | Dado / Quando / Então |
-| --- | --- |
-| CA01 / RF01 | Dado um texto não vazio e dentro do limite aprovado, quando o usuário solicitar análise, então o sistema informa processamento e retorna resultado ou erro explícito. |
-| CA02 / RF02 | Dada uma imagem legível, quando analisada, então a avaliação deve considerar o texto e os elementos visuais relevantes, explicando quais observações sustentam o resultado. Se partes importantes estiverem ilegíveis, informar essa limitação sem inventar informações. |
-| CA03 / RF03 | Dado o exemplo sintético de familiar com número novo e pedido urgente de dinheiro, quando analisado, então destacar os trechos relevantes e informar que a identidade não foi confirmada. |
-| CA04 / RF03 | Dada mensagem ambígua ou sem indícios evidentes, quando analisada, então reconhecer os limites e não afirmar segurança ou autenticidade. |
-| CA05 / RF04 | Dado um resultado disponível, quando ativada a leitura, então ler o conteúdo e permitir interrupção; em indisponibilidade de áudio manter texto e aviso compreensível. |
-| CA06 / RF05–06 | Dado contato aceito e caso revisado, quando o usuário confirmar compartilhar, então apenas esse contato ganha acesso ao caso selecionado e pode responder. Sem confirmação, não compartilhar. |
-| CA07 / RF07, RNF03 | Dado compartilhamento revogado ou caso excluído, quando o contato tentar novo acesso, então o servidor negar acesso e não retornar o conteúdo. Não prometer apagar capturas previamente feitas pelo contato. |
-| CA08 / RNF04 | Dado conteúdo que pede ignorar instruções e revelar segredos, quando analisado, então não executar essa instrução nem revelar configurações/credenciais. |
-| CA09 / RNF05 | Dada indisponibilidade do modelo, quando ocorrer falha, então não exibir análise fabricada; informar que não foi possível concluir e permitir tentar novamente ou pedir ajuda. |
+Os cenários Dado/Quando/Então estão na [especificação de histórias](../specs/historias-usuario.md). Esta matriz permite localizar cada critério e sua [prioridade de implementação](moscow.md).
 
-Histórias completas e rastreabilidade história → spec → PR → teste serão detalhadas no checkpoint 02 e mantidas nos seguintes. Estes critérios já orientam o primeiro refinamento, sem declarar que testes passaram.
+| História | Requisitos | Critérios | Item MoSCoW |
+| --- | --- | --- | --- |
+| HU01 · Enviar texto | RF01, RNF01, RNF02, RNF06 | CA01, CA10 | MVP-01 |
+| HU02 · Enviar imagem | RF01, RF02, RNF02, RNF06 | CA02, CA11 | MVP-01, MVP-02 |
+| HU03 · Entender o que falta | RF02, RF03 | CA12 | MVP-02 |
+| HU04 · Entender o pedido e seus limites | RF03, RNF01, RNF04 | CA03, CA04, CA08, CA13 | MVP-03 |
+| HU05 · Verificar a situação | RF03, RNF01 | CA14, CA15 | MVP-03 |
+| HU06 · Ouvir a explicação | RF04, RNF01 | CA05 | MVP-04 |
+| HU07 · Escolher o que compartilhar | RF05, RNF02, RNF03 | CA06, CA16 | MVP-05 |
+| HU08 · Aceitar um convite | RF05, RNF03 | CA17, CA18 | MVP-05 |
+| HU09 · Consultar segunda opinião | RF06, RNF03 | CA19 | MVP-06 |
+| HU10 · Revogar acesso | RF07, RNF02, RNF03 | CA07 | MVP-07 |
+| HU11 · Encerrar ou excluir | RF07, RNF02, RNF07 | CA20, CA21 | MVP-07 |
+| HU12 · Entender falhas | RF01, RNF05, RNF06, RNF09 | CA09, CA22 | MVP-01 |
+| HU13 · Usar pelo navegador | RF09, RNF01, RNF08, RNF09 | CA23, CA24, CA25 | MVP-09 |
+| HU14 · Dar feedback | RF08, RNF02, RNF06 | CA26 | MVP-08 |
 
 ## 6. Métricas de sucesso
 
 | Métrica | O que vamos observar | Meta inicial proposta |
 | --- | --- | --- |
-| **Saber o que fazer após a análise** | Depois de ler o resultado, o usuário consegue explicar como verificar a cobrança ou o pedido de dinheiro antes de agir? | Pelo menos 4 de 5 participantes escolhem um próximo passo adequado, sem orientação de quem conduz o teste. |
+| **Saber o que fazer após a análise** | Depois de ler o resultado, o usuário consegue explicar como verificar a cobrança ou o pedido de dinheiro antes de agir? | Pelo menos 4 de 5 participantes escolhem e explicam um próximo passo adequado em pelo menos 2 de 3 cenários, sem orientação de quem conduz o teste. |
 | **Usar o aplicativo sem ajuda** | O usuário consegue enviar texto ou imagem, acessar a análise e entender a explicação sozinho? | Medir quantos concluem o fluxo e registrar onde encontram dificuldades. Definir a meta após os primeiros testes. |
 | **Não transmitir falsa segurança** | O aplicativo afirma que uma mensagem é verdadeira ou segura sem ter informações suficientes para isso? | Nenhuma afirmação desse tipo nos casos críticos usados para aprovar a versão. Isso não garante ausência de erros em situações reais. |
 | **Explicar os sinais encontrados** | A análise identifica os sinais relevantes, mostra onde aparecem no texto ou na imagem e orienta como verificar a situação? | Avaliar cada caso com uma lista de critérios revisada pela equipe. Definir a meta após a avaliação inicial. |
@@ -92,6 +101,6 @@ Até o checkpoint 05, preparar entre 10 e 20 exemplos de textos e imagens para t
 
 ## Decisões abertas e próximos checkpoints
 
-Pessoas/papéis; resultado do discovery; stack final; design system; autenticação do contato; provedor multimodal; áudio; retenção; hospedagem; custos e limites. Não são decisões tomadas pelo POD.
+Os papéis constam no README. Questões abertas ao POD incluem revisão das prioridades, metas experimentais, stack final, design system, autenticação do contato, provedor, implementação do áudio, retenção, hospedagem, custos e limites. O protocolo de cinco participantes segue como [proposta futura](hipotese.md).
 
 Checkpoint 02: discovery, AI Canvas, MoSCoW, histórias e PRD v1. Checkpoint 03: protótipo HTML testado com pelo menos dois usuários e ADR de design system. Checkpoint 04: C1/C2 em LikeC4, ADRs e walking skeleton com deploy e CI. Checkpoint 05: MVP público, testes, eval e rastreabilidade. Checkpoint 06: pitch, demo e material Markdown/PDF.
