@@ -1,4 +1,4 @@
-# [AGENTS.md](http://AGENTS.md) v0 — Antes de Clicar
+# AGENTS.md — Antes de Clicar
 
 Escopo: repositório inteiro.
 
@@ -8,10 +8,10 @@ Este arquivo orienta os agentes de IA utilizados no desenvolvimento do projeto. 
 
 Antes de trabalhar, consulte:
 
-- [README.md](http://README.md)
-- docs/produto/[prd.md](http://prd.md)
-- docs/produto/[hipotese.md](http://hipotese.md)
-- docs/produto/[lean-canvas.md](http://lean-canvas.md)
+- [README.md](README.md)
+- [prd.md](docs/produto/prd.md)
+- [hipotese.md](docs/produto/hipotese.md)
+- [lean-canvas.md](docs/produto/lean-canvas.md)
 
 O Antes de Clicar é uma PWA que ajuda adultos com dificuldade para avaliar mensagens de cobrança e pedidos de dinheiro a entender sinais de atenção e saber como verificar a situação antes de agir.
 
@@ -25,7 +25,7 @@ Não ampliar o escopo para outras categorias de fraude sem decisão do POD. Se h
 
 ## 2. Fase atual e decisões técnicas
 
-Fase atual: checkpoint 01 — documentação e definição inicial.
+Fase atual: checkpoint 02 — discovery documental, AI Canvas, MoSCoW, histórias, PRD v1 e validação documental.
 
 Enquanto esta fase estiver vigente, não criar aplicação, protótipo, deploy, modelo LikeC4 ou dependências sem tarefa autorizada pelo POD.
 
@@ -78,7 +78,7 @@ Não modificar arquivos sem relação com a tarefa nem sobrescrever alterações
 - Não publicar alterações remotas, fazer merge ou criar tags de checkpoint sem instrução explícita do POD.
 - Manter rastreabilidade história → especificação → PR → teste conforme os artefatos evoluírem.
 - Não afirmar que entrevista, revisão, teste, avaliação de IA, deploy ou configuração foi realizado sem evidência.
-- No checkpoint 01, o CI documental não deve ser apresentado como teste do funcionamento do produto.
+- O CI documental não deve ser apresentado como teste do funcionamento do produto.
 - Quando houver código, executar verificações proporcionais ao risco e aos critérios de aceite.
 - Não desativar testes ou alterar critérios apenas para obter aprovação.
 - Registrar verificações não executadas e explicar o motivo.
@@ -229,15 +229,9 @@ Distinguir verificações automáticas de avaliações que exigem revisão human
 - Indicar se uma alteração foi apenas proposta ou efetivamente aplicada.
 - Atualizar este arquivo quando houver mudanças de fase, stack, comandos ou regras do projeto.
 
-## 12. Verificação disponível no checkpoint 01
+## 12. Verificação documental
 
-Na raiz do repositório, executar:
-
-**python scripts/validar\_[entrega.py](http://entrega.py)**
-
-No Windows, se o comando python não estiver disponível, usar:
-
-**py scripts/validar\_[entrega.py](http://entrega.py)**
+Execute `python scripts/validar_entrega.py --checkpoint 02` na raiz. Use `--checkpoint 01` para a estrutura anterior. No Windows, o lançador `py` também pode ser usado.
 
 Essa verificação avalia a estrutura documental implementada no script. Não comprova a qualidade do conteúdo, o funcionamento da aplicação ou a qualidade das respostas da IA.
 

@@ -2,7 +2,7 @@
 
 **Data:** 16/11/2026.\
 **POD:** Antes de Clicar — Grupo 11.\
-**Status:** documentos revisados na conversa e execução local do script de validação informada pela responsável. Resultado da execução, consolidação no repositório, aprovação coletiva e procedimentos no GitHub ainda precisam ser registrados.
+**Status:** checkpoint 01 consolidado e integrado à `main` por meio da PR #1, aprovada por dois integrantes e mesclada em 17/11/2026. Commit de merge: `064490ba05de8f290ec1502c8e10b9d5ec0d0b51`. A confirmação da proteção da branch `main` e do acesso do professor permanece pendente.
 
 ## Contexto e decisões de produto
 
@@ -62,7 +62,7 @@ O assistente não implementou a aplicação, não realizou entrevistas ou testes
 
 ## Organização da entrega
 
-**Tag prevista para a entrega:** `checkpoint-01`. Sua criação e publicação ainda não foram confirmadas.
+**Tag da entrega:** `checkpoint-01`, associada ao commit de merge `064490ba05de8f290ec1502c8e10b9d5ec0d0b51`.
 
 O workflow apresentado inicialmente contém uma regra de `push` para `entrega/checkpoint-01`. Essa configuração deverá ser alinhada à branch escolhida, caso se queira executar a validação a cada envio de commits para ela. A regra de validação dos PRs destinados à `main` já consta no YAML apresentado.
 
@@ -91,28 +91,30 @@ A responsável revisou criticamente as propostas do assistente e solicitou as co
 | Papéis informados no README | Product Owner: Thabata Leite de Souza Munhoz. Tech Lead: Juan Pablo Alves Almeida. Quality & Ops: Rebeca Oliveira Assis Santos. |
 | Operador e participantes do mob | A registrar. Os papéis informados não comprovam participação em uma sessão de mob. |
 | Documentos revisados na conversa | PRD, Lean Canvas, hipótese de valor, diário agêntico, AGENTS.md e README. |
-| Documentos efetivamente atualizados no repositório | A confirmar, indicando os arquivos e o commit correspondente. |
+| Documentos efetivamente atualizados no repositório | Documentos consolidados na branch `feature/checkpoint-01` e integrados à `main` pela PR #1 em 17/11/2026. |
 | Execução local do script | A responsável informou que executou o script de validação na própria máquina. |
-| Comando utilizado e resultado | A registrar. A saída do terminal não foi fornecida; não é possível registrar aprovação da validação apenas com a confirmação de execução. |
+| Comando utilizado e resultado | A execução local foi informada pela responsável; o workflow de CI da PR #1 concluiu com sucesso. |
 | Decisões aprovadas ou rejeitadas coletivamente pelo POD | A registrar, com justificativas. |
-| Branch `feature/checkpoint-01` | Nome aceito na conversa; criação e envio ao GitHub ainda não confirmados. |
-| PR e revisão de outro integrante | A registrar o link e o resultado da revisão. |
-| Execução de CI | A registrar o link e o resultado do job `validar-documentos`. |
-| Proteção da `main` e acesso do professor | A confirmar no GitHub. |
-| Commit da entrega | A registrar o identificador. |
-| Tag `checkpoint-01` | A registrar o commit associado e o horário de criação/publicação. |
+| Branch `feature/checkpoint-01` | Branch utilizada para abrir a PR #1. |
+| PR e revisão de outro integrante | PR #1 aprovada por dois integrantes e mesclada em 17/11/2026. |
+| Execução de CI | Workflow da PR #1 concluído com sucesso. |
+| Proteção da `main` e acesso do professor | Permanecem pendentes de confirmação. |
+| Commit da entrega | Merge commit: `064490ba05de8f290ec1502c8e10b9d5ec0d0b51`. |
+| Tag `checkpoint-01` | Associada ao merge commit `064490ba05de8f290ec1502c8e10b9d5ec0d0b51`. |
 
 ## Pendências para concluir o checkpoint
 
- 1. Confirmar que as versões revisadas estão salvas nos arquivos do projeto.
- 2. Conferir a consistência entre público, escopo, análise de imagens e compartilhamento opcional.
- 3. Confirmar a retirada do roteiro de entrega e de seu link no README, conforme a decisão tomada.
- 4. Alinhar a configuração do workflow à branch escolhida.
- 5. Registrar a saída da validação local e corrigir eventuais falhas.
- 6. Revisar os documentos e as propostas com o POD.
- 7. Enviar as alterações, abrir o PR e obter revisão de outro integrante.
- 8. Conferir o CI, a proteção da `main` e o acesso do professor.
- 9. Após aprovação e merge, publicar a tag `checkpoint-01`.
-10. Completar o diário com as evidências efetivamente obtidas.
+- [x] Confirmar que as versões revisadas estão salvas nos arquivos do projeto.
+- [x] Conferir a consistência entre público, escopo, análise de imagens e compartilhamento opcional.
+- [x] Confirmar a retirada do roteiro de entrega e de seu link no README, conforme a decisão tomada.
+- [x] Alinhar a configuração do workflow à branch escolhida.
+- [x] Registrar a validação documental e corrigir eventuais falhas.
+- [x] Revisar os documentos e as propostas com o POD.
+- [x] Enviar as alterações, abrir a PR #1 e obter aprovação de dois integrantes.
+- [x] Conferir o CI e integrar a PR #1 à `main`.
+- [x] Registrar a tag `checkpoint-01` associada ao merge commit.
+- [ ] Confirmar a proteção da branch `main`.
+- [ ] Confirmar o acesso do professor ao repositório.
+- [x] Completar o diário com as evidências efetivamente obtidas.
 
 A validação estrutural dos documentos não comprova o funcionamento da aplicação, a qualidade das respostas da IA ou a execução das configurações no GitHub. Não registrar como concluídos procedimentos apenas planejados.

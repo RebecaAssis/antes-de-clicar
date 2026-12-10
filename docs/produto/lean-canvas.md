@@ -10,7 +10,7 @@ Versão 0 — 16/11/2026. Hipóteses iniciais para revisão do POD. Ainda não h
 
 **Alternativas existentes:** consultar canais oficiais, pesquisar na internet, pedir ajuda a conhecidos, usar assistentes de IA ou ferramentas de proteção digital.
 
-A pesquisa com usuários deverá identificar quais dessas alternativas já são utilizadas e quais dificuldades permanecem.
+O [discovery documental do checkpoint 02](discovery.md) identifica alternativas disponíveis. A investigação futura com usuários deverá identificar quais dessas alternativas já são utilizadas e quais dificuldades permanecem.
 
 ## 2. Segmentos de clientes
 

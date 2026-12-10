@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main, entrega/checkpoint-01]
+    branches: [main, feature/**]
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,4 +16,4 @@ jobs:
         with:
           python-version: '3.12'
       - name: Conferir estrutura e identificacao
-        run: python scripts/validar_entrega.py
+        run: python scripts/validar_entrega.py --checkpoint 02
