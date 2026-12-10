@@ -34,7 +34,9 @@ Fonte: https://blog.google/security/new-ai-powered-scam-detection-features/
 
 Se o público consegue compartilhar conteúdo; quando pede ajuda; como reconhece um próximo passo adequado; preferência por áudio; exposição de dados; disponibilidade do contato; frequência de dúvidas; valor diante de alternativas e disposição de pagamento. Não concluir essas questões a partir de estatísticas gerais.
 
-## Roteiro breve de entrevista para o próximo checkpoint
+## Roteiro histórico para eventual investigação futura
+
+O checkpoint 02 adotou pesquisa documental. A [síntese atual](discovery.md) reconfere os dados e as bases de comparação. As perguntas abaixo ficam disponíveis para uma etapa futura, se o POD decidir utilizá-las.
 
 1. Conte a última vez que ficou em dúvida sobre uma mensagem recebida.
 2. O que fez primeiro? Que resultado teve?
